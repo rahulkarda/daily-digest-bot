@@ -1102,5 +1102,11 @@
     "file": "digests/2026-12-31.html",
     "title": "Daily Digest — Thursday, December 31, 2026",
     "items": 10
+  },
+  {
+    "date": "2027-01-01",
+    "file": "digests/2027-01-01.html",
+    "title": "Daily Digest — Friday, January 1, 2027",
+    "items": 10
   }
 ]
