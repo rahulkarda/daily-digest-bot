@@ -1108,5 +1108,11 @@
     "file": "digests/2027-01-01.html",
     "title": "Daily Digest — Friday, January 1, 2027",
     "items": 10
+  },
+  {
+    "date": "2027-01-02",
+    "file": "digests/2027-01-02.html",
+    "title": "Daily Digest — Saturday, January 2, 2027",
+    "items": 10
   }
 ]
